@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cauculadora 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="block-principal">
+        <div class="div-resultado">
+            <p class="resultado">0</p>
+        </div>
+        <div class="block1">
+            <div class="l1">
+                <button type="button" class="operador adisao" data-ope="+" onclick="ope(this)">+</button>
+                <button type="button" class="operador multiplicasao" data-ope="-" onclick="ope(this)">-</button>
+                <button type="button" class="operador subtrasao" data-ope="x" onclick="ope(this)">x</button>
+                <button type="button" class="operador divisao" data-ope="÷" onclick="ope(this)">÷</button>
+            </div>
+            <div class="block2">
+                <div class="bolck3">
+                    <div class="l2">
+                        <button type="button" class="number" data-numb="7" onclick="numb(this)">7</button>
+                        <button type="button" class="number" data-numb="8" onclick="numb(this)">8</button>
+                        <button type="button" class="number" data-numb="9" onclick="numb(this)">9</button>
+                    </div>
+                    <div class="l3">
+                        <button type="button" class="number" data-numb="4" onclick="numb(this)">4</button>
+                        <button type="button" class="number" data-numb="5" onclick="numb(this)">5</button>
+                        <button type="button" class="number" data-numb="6" onclick="numb(this)">6</button>
+                    </div>
+                    <div class="l4">
+                        <button type="button" class="number" data-numb="1" onclick="numb(this)">1</button>
+                        <button type="button" class="number" data-numb="2" onclick="numb(this)">2</button>
+                        <button type="button" class="number" data-numb="3" onclick="numb(this)">3</button>
+                    </div>
+                    <div class="l5">
+                        <button type="button" class="number" data-numb="0" onclick="numb(this)">0</button>
+                        <button type="button" class="clear" onclick="limpar()">AC</button>
+                        <button type="button" class="mil" onclick="ponto()">.</button>
+                    </div>
+                </div>
+                <button type="button" class="caucular" onclick="caucular()">=</button>
+            </div>
+        </div>
+    </div>
+    <script src="Script.js"></script>
+</body>
+</html>

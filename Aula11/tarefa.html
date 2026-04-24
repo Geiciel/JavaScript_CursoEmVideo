@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #tudo{
+            background-color: #00000011;
+            width: 500px;
+            height: 200px;
+            margin: auto;
+            margin-top: 20%;
+            border-radius: 20px;
+            box-shadow: 5px 5px 5px #9c9c9cb4;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        h1{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        #is{
+            padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div id="tudo">
+        <h1>Qual o teu país?</h1>
+        <input type="text" name="es" id="ies">
+        <input type="button" value="Verificar" onclick="verifique()">
+        <p id="res"></p>
+    </div>
+    <script>
+        function verifique(){
+            var pais = window.document.getElementById('ies')
+            var res = window.document.getElementById('res')
+            var ies = pais.value.toLowerCase()
+            if (ies != 'brasil') {
+                res.innerHTML = '<strong>Você é estrangeiro</strong>'
+            } else {
+                res.innerHTML = '<strong>Você é brasileiro</strong>'
+            }
+        }
+    </script>
+</body>
+</html>

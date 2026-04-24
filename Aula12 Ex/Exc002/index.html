@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Exercicio</title>
+</head>
+<body>
+    <header>
+        <h1>Idade</h1>
+    </header>
+    <section>
+        <div id="div-entrada">
+            <p>Ano de nacimento:</p>
+            <input type="number" name="ano" id="ano">
+            <p>Sexo:</p>
+            <input type="radio" name="radsex" id="fema" checked>
+            <label for="fema">Mulher</label>
+            <input type="radio" name="radsex" id="masc">
+            <label for="masc">Homem</label><br>
+            <button type="button" onclick="verificar()">Verificar</button>
+        </div>
+        <div id="result"></div>
+    </section>
+    <footer>
+        <p>&copy; CursoemVideo</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

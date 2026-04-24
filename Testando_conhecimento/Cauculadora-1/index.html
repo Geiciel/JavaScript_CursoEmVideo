@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cauculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="block-principal">
+        <div class="resultado">
+            <p class="result">0</p>
+        </div>
+        <div class="block1">
+            <div class="l1">
+                <div class="adisao" onclick="oper(this)"  data-oper="+">+</div>
+                <div class="subtrasao" onclick="oper(this)" data-oper="-">-</div>
+                <div class="multiplicasao" onclick="oper(this)" data-oper="*">x</div>
+                <div class="divisao" onclick="oper(this)" data-oper="/">÷</div>
+            </div>
+            <div class="block2">
+                <div class="bolck3">
+                    <div class="l2">
+                        <div class="n7" onclick="num(this)" data-num="7">7</div>
+                        <div class="n8" onclick="num(this)" data-num="8">8</div>
+                        <div class="n9" onclick="num(this)" data-num="9">9</div>
+                    </div>
+                    <div class="l3">
+                        <div class="n4" onclick="num(this)" data-num="4">4</div>
+                        <div class="n5" onclick="num(this)" data-num="5">5</div>
+                        <div class="n6" onclick="num(this)" data-num="6">6</div>
+                    </div>
+                    <div class="l4">
+                        <div class="n1" onclick="num(this)" data-num="1">1</div>
+                        <div class="n2" onclick="num(this)" data-num="2">2</div>
+                        <div class="n3" onclick="num(this)" data-num="3">3</div>
+                    </div>
+                    <div class="l5">
+                        <div class="n0" onclick="num(this)" data-num="0">0</div>
+                        <div class="mil" onclick="ponto()" date-ponto=".">.</div>
+                        <div class="clear" onclick="limpar()">AC</div>
+                    </div>
+                </div>
+                <div class="caucular" onclick="resultado()">=</div>
+            </div>
+        </div>
+    </div>
+    <script src="Script.js"></script>
+</body>
+</html>

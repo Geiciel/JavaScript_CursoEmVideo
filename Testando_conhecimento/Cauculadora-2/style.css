@@ -1,0 +1,79 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f7f7f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* ocupa a altura total da tela */
+}
+
+.block-principal {
+    display: inline-block;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: #f7f7f7;
+    box-shadow: 0px 0px 20px #00000028;
+}
+
+.div-resultado {
+    width: 400px;
+    height: 80px;
+    margin-bottom: 5px;
+    overflow: hidden;
+    border-radius: 8px 8px 0px 0px;
+    box-shadow: inset 5px 5px 3px black;
+    background-color: #1a1a1a;
+}
+
+.resultado {
+    width: 97.38%;
+    margin-top: 7px;
+    direction: rtl;
+    padding: 5px;
+    color: #fff;
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.block2 {
+    display: flex;
+}
+
+.l1, .l2, .l3, .l4, .l5 {
+    display: flex;
+}
+
+.operador, .number, .clear, .mil {
+    width: 100px;
+    height: 80px;
+}
+
+.caucular {
+    width: 100px;
+    height: 320px;
+    border-radius: 0px 0px 8px 0px;
+    background-color: orange;
+}
+
+.n0 {
+    border-radius: 0px 0px 0px 8px;
+}
+
+.operador, .number, .mil, .clear, .caucular {
+    font-size: 3rem;
+    font-weight: 400;
+}
+
+.adisao, .subtrasao, .multiplicasao, .divisao, .mil, .clear {
+    background-color: #5f5f5f;
+    color: #fff;
+}
+
+.n0, .n1, .n2, .n3, .n4, .n5, .n6, .n7, .n8, .n9 {
+    background-color: #cacaca;
+}
